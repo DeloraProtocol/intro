@@ -10,14 +10,16 @@
   if (!width || !height || !points.length) return;
   ctx.clearRect(0, 0, width, height);
   const radius = Math.min(width, height) * .47, cx = width / 2, cy = height / 2;
+  const dotScale = Math.min(1, Math.max(.5, Math.min(width, height) / 600));
   for (const [lon, lat] of points) {
    const a = lon * radians + phase, b = lat * radians;
    const z = Math.cos(b) * Math.cos(a);
    if (z <= 0) continue;
    const x = cx + Math.cos(b) * Math.sin(a) * radius;
    const y = cy - Math.sin(b) * radius * .96;
-   ctx.fillStyle = `rgba(125, 142, 132, ${.25 + z * .35})`;
-   ctx.beginPath(); ctx.arc(x, y, 1 + z * .6, 0, Math.PI * 2); ctx.fill();
+   const opacity = (.25 + z * .35) * (1 + (1 - dotScale));
+   ctx.fillStyle = `rgba(125, 142, 132, ${opacity})`;
+   ctx.beginPath(); ctx.arc(x, y, (1 + z * .6) * dotScale, 0, Math.PI * 2); ctx.fill();
   }
  }
  function resize() {

@@ -10,7 +10,7 @@
 .faq-section.faq-motion-ready .faq-list details[data-expanded="true"] summary span::after { transform:rotate(0); }
 /* Keep the Enterprise values on the same dark surface as the plan heading. */
 .pricing-table thead th, .pricing-table thead th:first-child, .pricing-table thead th:not(:first-child), .pricing-table thead th:last-child { height:84px; padding-block:18px; }
-.pricing-table tbody td:last-child { background:#171717; color:#f5f5f5; border-color:#383838; }
+.pricing-table tbody td:last-child { background:#171717; color:#f5f5f5; border-color:transparent; }
 .pricing-table tbody td:last-child .compare-included { color:#f5f5f5; }
 @media(max-width:700.999px) { .pricing-table thead th, .pricing-table thead th:first-child, .pricing-table thead th:not(:first-child), .pricing-table thead th:last-child { height:76px; padding-block:14px; } }
 /* A subtle shade change keeps dark actions dark on hover. */

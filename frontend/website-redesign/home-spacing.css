@@ -10,8 +10,9 @@
 @media(max-width:700px){
  .m-home .flows-home{padding-bottom:70px}
  .m-home .performance{padding:24px 20px 85px}
- .m-home .performance-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
- .m-home .performance-grid article,.m-home .performance-grid article:first-child,.m-home .performance-grid article:last-child{min-height:145px;padding:20px 18px}
+ .m-home .performance-grid{grid-template-columns:1fr;gap:8px}
+ .m-home .performance-grid article,.m-home .performance-grid article:first-child,.m-home .performance-grid article:last-child{min-height:0;padding:22px;justify-content:flex-start;gap:10px}
+ .m-home .performance .performance-grid article:nth-child(odd){padding-left:22px}
  .m-home .performance-grid strong{font-size:clamp(27px,7vw,34px)}
  .m-home .performance-grid .performance-detail p{font-size:13px}
  .m-home .delora-suite{padding-top:80px;padding-bottom:75px}

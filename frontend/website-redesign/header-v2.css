@@ -67,3 +67,9 @@ body{padding-top:84px}.header.mural-header{position:fixed;inset:0 0 auto;height:
 /* Reuse the desktop navigation icons in the mobile menu. */
 .header .mobile-nav nav a { display: flex; align-items: center; gap: 12px; }
 .header .mobile-nav .mobile-nav-icon { width: 19px; height: 19px; flex: 0 0 19px; color: inherit; }
+
+/* Keep menu content in place until the closing curtain has disappeared. */
+@media(max-width:1190px) and (prefers-reduced-motion:no-preference){
+ .header .mobile-nav:not(.is-open){transition:clip-path .24s cubic-bezier(.7,0,.84,0),visibility 0s linear .24s}
+ .header .mobile-nav:not(.is-open) nav a,.header .mobile-nav:not(.is-open) nav>span{transition:opacity 0s linear .24s,transform 0s linear .24s}
+}
