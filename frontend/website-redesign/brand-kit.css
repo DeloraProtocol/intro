@@ -8,3 +8,11 @@
 /* Match the heading scale used on the site's other inner pages. */
 .inner-page .brand-hero h1{font-size:clamp(48px,5vw,64px);font-weight:400;line-height:1.16;letter-spacing:-.035em}
 @media(max-width:700px){.inner-page .brand-hero h1{font-size:clamp(40px,10vw,48px)}}
+/* Keep different logo proportions visually balanced and controls centered on phones. */
+@media(max-width:700px){
+ .brand-preview{height:190px;padding:46px 16px 62px}
+ .brand-art-logo{width:min(55%,170px)}
+ .brand-art-emblem{width:min(25%,74px);max-height:74px}
+ .brand-art-powered{width:min(90%,280px)}
+ .brand-actions,.brand-card:hover .brand-actions,.brand-card:focus-within .brand-actions{left:50%;right:auto;bottom:14px;transform:translateX(-50%);opacity:1;visibility:visible;pointer-events:auto}
+}

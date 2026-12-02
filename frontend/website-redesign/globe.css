@@ -5,9 +5,11 @@
 .globe-stage{padding:0 24px}.globe-stage-inner{max-width:1392px}@media(max-width:900px){.globe-stage{padding:0 12px}}
 .globe-reporter{min-height:58px}.globe-stage.globe-scroll-ready{padding-left:calc((1 - var(--globe-progress,0)) * 6vw);padding-right:calc((1 - var(--globe-progress,0)) * 6vw)}.globe-scroll-ready .globe-stage-inner{max-width:100%}.globe-scroll-ready .globe-canvas-wrap{transform:scale(calc(.88 + var(--globe-progress,0) * .12));transform-origin:center center}@media(max-width:900px){.globe-stage.globe-scroll-ready{padding-left:calc((1 - var(--globe-progress,0)) * 4vw);padding-right:calc((1 - var(--globe-progress,0)) * 4vw)}}
 
-/* Render full-width until scroll position has been measured. */
-.globe-stage:not(.globe-scroll-ready){padding-left:0;padding-right:0}
-.globe-stage:not(.globe-scroll-ready) .globe-stage-inner{max-width:none}
+/* Start in the same inset state used by the scroll effect. */
+.globe-stage:not(.globe-scroll-ready){padding-left:6vw;padding-right:6vw}
+.globe-stage:not(.globe-scroll-ready) .globe-stage-inner{max-width:100%}
+@media(max-width:900px){.globe-stage:not(.globe-scroll-ready){padding-left:4vw;padding-right:4vw}}
+@media(prefers-reduced-motion:reduce){.globe-stage:not(.globe-scroll-ready){padding-left:0;padding-right:0}}
 
 /* Keep the route container still while its two lines change. */
 .globe-reporter{width:220px;min-width:0;transition:none}.globe-reporter.is-changing{opacity:1}.globe-address,.globe-amount{display:block;white-space:nowrap;will-change:transform,opacity}@media(max-width:900px){.globe-reporter{width:220px;min-width:0}}
